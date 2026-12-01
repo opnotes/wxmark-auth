@@ -1,6 +1,6 @@
 {
-  "version": "1.0.4",
-  "url": "https://github.com/opnotes/wxmark-auth/releases/download/v1.0.4/WxMark-Setup.exe",
-  "sha256": "80b0a10f76d3da478be332b5fd4c65b56553cb3620aaac23071ae06ef4932a48",
-  "notes": "关于窗口新增独立检查更新按钮，检查更新窗口改为统一自绘风格"
+  "version": "1.0.5",
+  "url": "https://github.com/opnotes/wxmark-auth/releases/download/v1.0.5/WxMark-Setup.exe",
+  "sha256": "da7c06cd54fe7d37e86d234d9dfa16583874f1dff4d9363a6e13d2832e676f42",
+  "notes": "检查更新和安装包下载支持多镜像自动切换，提升网络受限环境的可达性"
 }
