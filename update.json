@@ -1,6 +1,6 @@
 {
-  "version": "1.0.7",
-  "url": "https://github.com/opnotes/wxmark-auth/releases/download/v1.0.7/WxMark-Setup.exe",
-  "sha256": "1f68a923bbc7733abf3eb9f427bdf67abab739a7a54d9e573d7e5a291767f1e2",
-  "notes": "Explorer 重启后自动恢复托盘图标和角标；新增崩溃日志 crash.log 便于定位角标消失问题"
+  "version": "1.0.8",
+  "url": "https://github.com/opnotes/wxmark-auth/releases/download/v1.0.8/WxMark-Setup.exe",
+  "sha256": "212b971693688dadd42e89318269d9e65ad13e1834511fd4176fad21a798ab29",
+  "notes": "修改编号改为拖拽分配，一次保存生效；编号格显示任务栏图标，替换图标后可同步"
 }
