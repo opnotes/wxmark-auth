@@ -1,6 +1,6 @@
 {
-  "version": "1.0.3",
-  "url": "https://github.com/opnotes/wxmark-auth/releases/download/v1.0.3/WxMark-Setup.exe",
-  "sha256": "459105fdbd4c147c65221cf94b3cf923c929dcdffa385b7858cd86603a293f2b",
-  "notes": "托盘角标改为按图标固定绑定，不再因图标重排而错位"
+  "version": "1.0.4",
+  "url": "https://github.com/opnotes/wxmark-auth/releases/download/v1.0.4/WxMark-Setup.exe",
+  "sha256": "80b0a10f76d3da478be332b5fd4c65b56553cb3620aaac23071ae06ef4932a48",
+  "notes": "关于窗口新增独立检查更新按钮，检查更新窗口改为统一自绘风格"
 }
