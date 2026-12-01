@@ -1,6 +1,6 @@
 {
-  "version": "1.0.1",
-  "url": "https://github.com/opnotes/wxmark-auth/releases/download/v1.0.1/WxMark-Setup.exe",
-  "sha256": "7760fa66e5207256f7850a9ba7e1424373767f4b8abf8a0c9ba9e3fcbb240fff",
-  "notes": "修复托盘角标识别，版本 1.0.1"
+  "version": "1.0.2",
+  "url": "https://github.com/opnotes/wxmark-auth/releases/download/v1.0.2/WxMark-Setup.exe",
+  "sha256": "2f7d7770559aff05bade41e401710931ed6863097bf21f307fde8fcc9df769a2",
+  "notes": "修复修改编号二级菜单点击被吞的问题"
 }
