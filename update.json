@@ -1,6 +1,6 @@
 {
-  "version": "1.0.9",
-  "url": "https://github.com/opnotes/wxmark-auth/releases/download/v1.0.9/WxMark-Setup.exe",
-  "sha256": "c9327370f347bfcd7f9a01958aa08aff9c3846006e7064adb3ec335e936cb86e",
-  "notes": "分配编号窗口改为只显示任务栏图标，保存前按图标区分客户端"
+  "version": "1.0.10",
+  "url": "https://github.com/opnotes/wxmark-auth/releases/download/v1.0.10/WxMark-Setup.exe",
+  "sha256": "3235aa772692d13b903e0030be05e2f8ab8f9a83ef581ce5092941cd723d8fa3",
+  "notes": "精简托盘菜单：移除重新应用编号、手动绑定托盘图标、角标开关"
 }
